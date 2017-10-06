@@ -1,1 +1,1 @@
-Support my work http://jams.center/
+Website https://www.digitalwallonia.be/kissyourteacher2017/  -  Recorded by http://jams.center/
