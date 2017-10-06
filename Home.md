@@ -10,4 +10,12 @@ Inscris une équipe, aussi diversifiée que possible, comprenant au minimum un p
 - EventBrite: https://www.eventbrite.fr/e/billets-kiss-your-teacher-game-jam-2017-35623993323?_eboga=1154726612.1503667155
 
 ## Sponsors
-(WIP)
+- Digital Wallonia
+- Wallimage 
+- Agence du Numérique (AdN)
+- Microsoft Innovation Center Belgique (MIC)
+- Technobel
+- TechnocITé
+- WALGA
+- Quai 10
+- SeriousGame.be
