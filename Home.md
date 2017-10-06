@@ -1,5 +1,9 @@
 # Kiss Your Teacher Game Jam 2017
 
+## Kezako ?
+La Kill Kiss Your teacher Game Jam est un concours qui ambitionne de montrer une voie possible pour transformer l’école et la manière dont on y apprend ! Il s’agit de développer un jeu vidéo ou transmedia visant un objectif d’apprentissage.
+## Comment ? 
+Inscris une équipe, aussi diversifiée que possible, comprenant au minimum un profil technique (développeur/programmeur/game designer) et un profil pédagogique (enseignant, futur enseignant…) et idéalement un musicien/compositeur, un artiste/infographiste (2D, 3D) et propose un objectif lié à un défi d’apprentissage à relever !
 
 ## Liens
 - Annonce: https://www.digitalwallonia.be/kissyourteacher2017/
