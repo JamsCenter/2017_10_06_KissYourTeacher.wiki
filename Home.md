@@ -5,6 +5,10 @@ La Kill Kiss Your teacher Game Jam est un concours qui ambitionne de montrer une
 ## Comment ? 
 Inscris une équipe, aussi diversifiée que possible, comprenant au minimum un profil technique (développeur/programmeur/game designer) et un profil pédagogique (enseignant, futur enseignant…) et idéalement un musicien/compositeur, un artiste/infographiste (2D, 3D) et propose un objectif lié à un défi d’apprentissage à relever !
 
+
+## Resultat
+Access to games: [Itchio.io](http://itch.io/kissyourteacher)
+
 ## Liens
 - Annonce: https://www.digitalwallonia.be/kissyourteacher2017/
 - EventBrite: https://www.eventbrite.fr/e/billets-kiss-your-teacher-game-jam-2017-35623993323?_eboga=1154726612.1503667155
