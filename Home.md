@@ -7,6 +7,8 @@ Inscris une équipe, aussi diversifiée que possible, comprenant au minimum un p
 
 
 ## Resultat
+Playlist: https://www.youtube.com/watch?v=i17Cinc7CPY&list=PLTFXrECXb08Z711gCvL-WOqPwknzuFWQG
+Winner: [Battle Class](https://www.youtube.com/watch?v=gy7J8KWGQf8&index=2&list=PLTFXrECXb08Z711gCvL-WOqPwknzuFWQG) - [Re-Play](https://www.youtube.com/watch?v=CkeW9R8Kusc&index=3&list=PLTFXrECXb08Z711gCvL-WOqPwknzuFWQG)
 Access to games: [Itchio.io](http://itch.io/kissyourteacher)
 
 ## Liens
