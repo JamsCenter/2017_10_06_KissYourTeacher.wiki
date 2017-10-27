@@ -4,7 +4,7 @@ _#KYT3, 6-8th October 2017_
 - @kissyourteacher 
   - [Facebook](https://www.facebook.com/kissyourteacher/)
   - [Twitter](https://twitter.com/search?q=%23KYT3&src=tyah)
-- [EventBrite:](https://www.eventbrite.fr/e/billets-kiss-your-teacher-game-jam-2017-35623993323#) 
+- [EventBrite](https://www.eventbrite.fr/e/billets-kiss-your-teacher-game-jam-2017-35623993323#) 
 
 ## Sponsor
 - [DigitalWallonia.be](http://DigitalWallonia.be)
