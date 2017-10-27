@@ -14,6 +14,7 @@ Winner: [Battle Class](https://www.youtube.com/watch?v=gy7J8KWGQf8&index=2&list=
 Access to games: [Itchio.io](http://itch.io/kissyourteacher)   
 
 ## Press & Conférence
-- RTBF: https://www.rtbf.be/auvio/detail_empreinte-digitale-gaming-out?id=2267502
-- salon de l'éducation: https://twitter.com/pbalancier/status/921275364122427392 
+[![](https://github.com/JamsCenter/2017_10_06_KissYourTeacher/blob/master/WebRef/Images/PureFM_RTBF_Audio.PNG?raw=true)](https://www.rtbf.be/auvio/detail_empreinte-digitale-gaming-out?id=2267502)
+- RTBF (Interview): https://www.rtbf.be/auvio/detail_empreinte-digitale-gaming-out?id=2267502
 - RTBF (Audio): https://www.rtbf.be/auvio/detail_l-ambiance-de-la-game-jam-kiss-your-teacher-a-mons?id=2263476
+- salon de l'éducation: https://twitter.com/pbalancier/status/921275364122427392 
