@@ -27,20 +27,21 @@ _#KYT3, 6-8th October 2017_
 [Toxic speech](https://twitter.com/pbalancier/status/917103720508350465)‏         
 
 ## Games
-- [RE-Play*](https://onanagro.itch.io/re-play)
-- [Battle Class*](https://yaminoten.itch.io/battle-class-kyt3) 
-- [J'AMPERE le fil!](https://croquette.itch.io/kyt2017-jampere-le-fil)
-- [Teaching Simulator](https://corbal.itch.io/teaching-simulator)
+- [RE-Play*](https://onanagro.itch.io/re-play) [Video](https://youtu.be/CkeW9R8Kusc)
+- [Battle Class*](https://yaminoten.itch.io/battle-class-kyt3) [Video](https://youtu.be/gy7J8KWGQf8)
+- [J'AMPERE le fil!](https://croquette.itch.io/kyt2017-jampere-le-fil) [Video](https://youtu.be/sb5KjASaGyg)
+- [Teaching Simulator](https://corbal.itch.io/teaching-simulator) [Video](https://www.youtube.com/watch?v=GHykAvW7ZhE)
+- [Thunder Learn](https://youtu.be/gGcWFD7Fen4) [Video](https://youtu.be/gGcWFD7Fen4)
 
-- [Room Story](https://maximedotremont.itch.io/room-story)
-- [A True Vey](https://murlocarus.itch.io/a-true-vey-de-laide)
-- [APiCodeurs](https://benoitbm.itch.io/apicodeurs)
-- [MathStone](https://thomasrome.itch.io/mathstone)
-- [Pigway to Heaven](https://entropia-studio.itch.io/pigway-to-heaven)
-- [Reign Adventure](https://skeloson.itch.io/prism-legacy)
-- [Prism Legacy](https://skeloson.itch.io/prism-legacy)
-- [Hirochi's Tavern](https://dianoctis.itch.io/hiroshis-tavern)
-- [AudioTales](https://spotline.itch.io/audiotales)
+- [Room Story](https://maximedotremont.itch.io/room-story) [Video]()
+- [A True Vey](https://murlocarus.itch.io/a-true-vey-de-laide) [Video]()
+- [APiCodeurs](https://benoitbm.itch.io/apicodeurs) [Video]()
+- [MathStone](https://thomasrome.itch.io/mathstone) [Video]()
+- [Pigway to Heaven](https://entropia-studio.itch.io/pigway-to-heaven) [Video]()
+- [Reign Adventure](https://skeloson.itch.io/prism-legacy) [Video]()
+- [Prism Legacy](https://skeloson.itch.io/prism-legacy) [Video]()
+- [Hirochi's Tavern](https://dianoctis.itch.io/hiroshis-tavern) [Video]()
+- [AudioTales](https://spotline.itch.io/audiotales) [Video]()
 
 _______________________
 [![](https://www.kissyourteacher.be/wp-content/uploads/2015/05/DW-Couleur-RVB-300x199.jpg)](DigitalWallonia.be)                
