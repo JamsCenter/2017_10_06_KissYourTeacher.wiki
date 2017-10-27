@@ -7,8 +7,8 @@ _#KYT3, 10th October 2017_
 
 
 ## Sponsor
-[![](https://www.kissyourteacher.be/wp-content/uploads/2015/05/DW-Couleur-RVB-300x199.jpg)](DigitalWallonia.be)       
-[![](http://www.kissyourteacher.be/wp-content/uploads/2015/05/walli-entrep.jpg)](http://www.wallimage.be/entreprises?lang=fr)      
+- [DigitalWallonia.be](http://DigitalWallonia.be)
+- [wallimage.be/entreprises](http://www.wallimage.be/entreprises?lang=fr)
 ### Participation
 - UWalga
 - SeriousGame.be
@@ -20,3 +20,6 @@ _#KYT3, 10th October 2017_
 
 ## Contact
 [Pascal Balancier](https://www.linkedin.com/in/pascalbalancier)
+
+[![](https://www.kissyourteacher.be/wp-content/uploads/2015/05/DW-Couleur-RVB-300x199.jpg)](DigitalWallonia.be)                
+[![](http://www.kissyourteacher.be/wp-content/uploads/2015/05/walli-entrep.jpg)](http://www.wallimage.be/entreprises?lang=fr)   
