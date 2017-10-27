@@ -16,6 +16,7 @@ Access to games: [Itchio.io](http://itch.io/kissyourteacher)
 ## Press & Conférence
 - RTBF: https://www.rtbf.be/auvio/detail_empreinte-digitale-gaming-out?id=2267502
 - salon de l'éducation: https://twitter.com/pbalancier/status/921275364122427392 
+- RTBF (Audio): https://www.rtbf.be/auvio/detail_l-ambiance-de-la-game-jam-kiss-your-teacher-a-mons?id=2263476
 ## Liens
 - Annonce: https://www.digitalwallonia.be/kissyourteacher2017/
 - EventBrite: https://www.eventbrite.fr/e/billets-kiss-your-teacher-game-jam-2017-35623993323?_eboga=1154726612.1503667155
