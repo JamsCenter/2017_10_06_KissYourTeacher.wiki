@@ -1,3 +1,3 @@
-- [https://www.kissyourteacher.be/](https://www.kissyourteacher.be/)
+- [kissyourteacher.be](https://www.kissyourteacher.be/)
 - [Facebook](https://www.facebook.com/kissyourteacher/)
 - [#KYT3](https://twitter.com/search?q=%23KYT3&src=tyah)
