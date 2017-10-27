@@ -26,6 +26,22 @@ _#KYT3, 6-8th October 2017_
 [Onanagro Studio](https://twitter.com/OnanagroStudio)     
 [Toxic speech](https://twitter.com/pbalancier/status/917103720508350465)‏         
 
+## Games
+- [RE-Play*](https://onanagro.itch.io/re-play)
+- [Battle Class*](https://yaminoten.itch.io/battle-class-kyt3) 
+- [J'AMPERE le fil!](https://croquette.itch.io/kyt2017-jampere-le-fil)
+- [Teaching Simulator](https://corbal.itch.io/teaching-simulator)
+
+- [Room Story](https://maximedotremont.itch.io/room-story)
+- [A True Vey](https://murlocarus.itch.io/a-true-vey-de-laide)
+- [APiCodeurs](https://benoitbm.itch.io/apicodeurs)
+- [MathStone](https://thomasrome.itch.io/mathstone)
+- [Pigway to Heaven](https://entropia-studio.itch.io/pigway-to-heaven)
+- [Reign Adventure](https://skeloson.itch.io/prism-legacy)
+- [Prism Legacy](https://skeloson.itch.io/prism-legacy)
+- [Hirochi's Tavern](https://dianoctis.itch.io/hiroshis-tavern)
+- [AudioTales](https://spotline.itch.io/audiotales)
+
 _______________________
 [![](https://www.kissyourteacher.be/wp-content/uploads/2015/05/DW-Couleur-RVB-300x199.jpg)](DigitalWallonia.be)                
 [![](http://www.kissyourteacher.be/wp-content/uploads/2015/05/walli-entrep.jpg)](http://www.wallimage.be/entreprises?lang=fr)   
