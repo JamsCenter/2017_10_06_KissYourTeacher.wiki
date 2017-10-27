@@ -8,12 +8,14 @@ _#KYT3, 10th October 2017_
 
 ## Sponsor
 - [DigitalWallonia.be](http://DigitalWallonia.be)
-- [wallimage.be/entreprises](http://www.wallimage.be/entreprises?lang=fr)
+- [wallimage.be](http://www.wallimage.be/entreprises?lang=fr)
 ### Participation
 - UWalga
 - SeriousGame.be
-- Gaming OUT (FOr’J et le Quai 10)
-- Microsoft Innovation Center de Mons (MIC)
+- Gaming OUT 
+ - FOr’J
+ - Quai 10
+- Microsoft Innovation Center de Mons
 - Technobel
 - TechnocITé
 - l’Agence du Numérique (AdN)
