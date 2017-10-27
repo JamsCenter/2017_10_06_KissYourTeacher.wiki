@@ -27,11 +27,11 @@ _#KYT3, 6-8th October 2017_
 [Toxic speech](https://twitter.com/pbalancier/status/917103720508350465)‏         
 
 ## Games
-- [RE-Play*](https://onanagro.itch.io/re-play) [Video](https://youtu.be/CkeW9R8Kusc)
-- [Battle Class*](https://yaminoten.itch.io/battle-class-kyt3) [Video](https://youtu.be/gy7J8KWGQf8)
-- [J'AMPERE le fil!](https://croquette.itch.io/kyt2017-jampere-le-fil) [Video](https://youtu.be/sb5KjASaGyg)
-- [Teaching Simulator](https://corbal.itch.io/teaching-simulator) [Video](https://www.youtube.com/watch?v=GHykAvW7ZhE)
-- [Thunder Learn](https://youtu.be/gGcWFD7Fen4) [Video](https://youtu.be/gGcWFD7Fen4)
+-[RE-Play*](https://onanagro.itch.io/re-play) [Video](https://youtu.be/CkeW9R8Kusc)
+-[Battle Class*](https://yaminoten.itch.io/battle-class-kyt3) [Video](https://youtu.be/gy7J8KWGQf8)
+-[J'AMPERE le fil!](https://croquette.itch.io/kyt2017-jampere-le-fil) [Video](https://youtu.be/sb5KjASaGyg)
+-[Teaching Simulator](https://corbal.itch.io/teaching-simulator) [Video](https://www.youtube.com/watch?v=GHykAvW7ZhE)
+-[Thunder Learn](https://youtu.be/gGcWFD7Fen4) [Video](https://youtu.be/gGcWFD7Fen4)
 
 
 - [Room Story](https://maximedotremont.itch.io/room-story) [Video](https://youtu.be/r5e_m0gsGfw)
