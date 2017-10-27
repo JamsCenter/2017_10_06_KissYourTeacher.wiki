@@ -1,8 +1,10 @@
 ## Kiss Your Teacher GJ
+_#KYT3_
 - [kissyourteacher.be](https://www.kissyourteacher.be/)
-- [Facebook]()
-- @kissyourteacher ([FB](https://www.facebook.com/kissyourteacher/), [Twitter]())
-- [#KYT3](https://twitter.com/search?q=%23KYT3&src=tyah)
+- @kissyourteacher 
+  - [Facebook](https://www.facebook.com/kissyourteacher/)
+  - [Twitter]((https://twitter.com/search?q=%23KYT3&src=tyah))
+
 
 
 ## Event Sponsor
