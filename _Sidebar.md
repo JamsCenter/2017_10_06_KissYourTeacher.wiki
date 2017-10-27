@@ -15,7 +15,7 @@ _#KYT3, 10th October 2017_
 - Gaming OUT 
  - FOr’J
  - Quai 10
-- Microsoft Innovation Center de Mons
+- MIC Mons
 - Technobel
 - TechnocITé
 - l’Agence du Numérique (AdN)
