@@ -24,7 +24,7 @@ _#KYT3, 6-8th October 2017_
 [Pascal Balancier](https://www.linkedin.com/in/pascalbalancier)
 ### Winners
 [Onanagro Studio](https://twitter.com/OnanagroStudio)             
-[Toxic speech](https://twitter.com/pbalancier/status/917103720508350465)‏                 
+[Toxic speech](https://www.facebook.com/ToxicSpeech/)‏                 
 
 ## Games
 [RE-Play*](https://onanagro.itch.io/re-play) :   [Video](https://youtu.be/CkeW9R8Kusc)        
