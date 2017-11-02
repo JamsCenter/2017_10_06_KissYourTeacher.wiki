@@ -21,7 +21,9 @@ _#KYT3, 6-8th October 2017_
 - l’Agence du Numérique (AdN)
 
 ## Contact
-[Pascal Balancier](https://www.linkedin.com/in/pascalbalancier)
+[Pascal Balancier](https://www.linkedin.com/in/pascalbalancier)      
+[Julien Annart](https://www.facebook.com/julien.annart)       
+[Stree Eloi](https://www.facebook.com/streeeloi)      
 ### Winners
 [Onanagro Studio](https://twitter.com/OnanagroStudio)             
 [Toxic speech](https://www.facebook.com/ToxicSpeech/)‏                 
