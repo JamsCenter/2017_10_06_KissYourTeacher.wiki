@@ -12,6 +12,7 @@ Inscris une équipe, aussi diversifiée que possible, comprenant au minimum un p
 Playlist: [Videos of the event](https://www.youtube.com/watch?v=i17Cinc7CPY&list=PLTFXrECXb08Z711gCvL-WOqPwknzuFWQG)        
 Winner: [Battle Class](https://www.youtube.com/watch?v=gy7J8KWGQf8&index=2&list=PLTFXrECXb08Z711gCvL-WOqPwknzuFWQG) - [Re-Play](https://www.youtube.com/watch?v=CkeW9R8Kusc&index=3&list=PLTFXrECXb08Z711gCvL-WOqPwknzuFWQG)        
 Access to games: [Itchio.io](http://itch.io/kissyourteacher)   
+Dropbox Access: [All Videos](https://www.dropbox.com/sh/2mwpc8mbtwqaj95/AABsVzJ5huSKvOMJ8cUro5OGa?dl=0)
 
 ## Press & Conférence
 [![](https://github.com/JamsCenter/2017_10_06_KissYourTeacher/blob/master/WebRef/Images/PureFM_RTBF_Audio.PNG?raw=true)](https://www.rtbf.be/auvio/detail_empreinte-digitale-gaming-out?id=2267502)
